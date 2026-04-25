@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Section</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <img src="logo.png">
+        </div>
+
+        <div class="navBtn">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="blog.html">Blog</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <button id="mode-toggle">🌙</button>
+    </div>
+
+    <section class="contact-section">
+        <h2 style="text-align: center; margin: 20px; color: red; text-shadow: 2px 2px 2px white;">Contact Me</h2>
+        <p style="text-align: center; font-size: larger; margin-bottom: 10px;">Feel free to reach out for collaborations or queries</p>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h3 style="text-align: center; margin: 20px; ">Get in Touch</h3>
+
+                <p><i class="fa-solid fa-location-dot"></i> Agra, India</p>
+                <p><i class="fa-solid fa-envelope"></i> samiparmar3@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i> +91 6395725199</p>
+
+                <div class="social-links">
+                    <a href="https://github.com/samiparmar3" target="_blank">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/sumit-parmar-952b22311" target="_blank">
+                        <i class="fa-brands fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form id="form">
+                    <div class="input-box">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" id="name" placeholder="Your Name">
+                    </div>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" id="email" placeholder="Your Email">
+                    </div>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-pen"></i>
+                        <input type="text" id="subject" placeholder="Subject">
+                    </div>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-message"></i>
+                        <textarea id="message" placeholder="Your Message"></textarea>
+                    </div>
+
+                    <button type="submit" id="btn">
+                        <i class="fa-solid fa-paper-plane"></i> Send Message
+                    </button>
+
+                    <p id="status"></p>
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

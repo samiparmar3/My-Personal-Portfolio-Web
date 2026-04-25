@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Section</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <img src="logo.png">
+        </div>
+
+        <div class="navBtn">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="blog.html">Blog</a>
+            <a href="content.html">Contact</a>
+        </div>
+
+        <button id="mode-toggle">🌙</button>
+    </div>
+    <div class="heading">
+
+        <h3>" My Blog "</h3>
+        <label>Select Blog Type:</label>
+        <select onchange="filterBlog(this.value)">
+            <option value="all">All</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="React">React</option>
+        </select>
+    </div>
+
+    <div class="blog-grid">
+
+
+        <div class="blog-card">
+            <img src="blog1.jpg" alt="">
+            <div class="blog-content">
+                <span class="tag">CSS</span>
+                <p class="ques">What is Flexbox and why is it used?</p>
+                <p class="ans">Flexbox is a layout module that helps align items efficiently in rows or columns.</p>
+                <a href="https://www.w3schools.com/css/" target="_blank" class="explore-btn">
+                    Explore More
+                </a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">1 April 2026</p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="blog-card">
+            <img src="https://res.cloudinary.com/cloudinary-marketing/images/f_auto,q_auto/v1649718594/Web_Assets/blog/working_with_css_22218720ab/working_with_css_22218720ab.jpg?_i=AA"
+                alt="">
+            <div class="blog-content">
+                <span class="tag">CSS</span>
+                <p class="ques">What is CSS Grid?</p>
+                <p class="ans">CSS Grid is used to create complex layouts easily.</p>
+                <a href="https://www.w3schools.com/css/" target="_blank" class="explore-btn">
+                    Explore More
+                </a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">2 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://www.ionos.com/digitalguide/fileadmin/DigitalGuide/Teaser/html-tagst.jpg" alt="">
+            <div class="blog-content">
+                <span class="tag">HTML</span>
+                <p class="ques">What is semantic HTML?</p>
+                <p class="ans">Semantic HTML improves readability and SEO.</p>
+                <a href="https://www.w3schools.com/html/" target="_blank" class="explore-btn">
+                    Explore More
+                </a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">3 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://aiyoit.com/tutorial/wp-content/uploads/2023/07/HTML-Media.png" alt="">
+            <div class="blog-content">
+                <span class="tag">HTML</span>
+                <p class="ques">What is HTML?</p>
+                <p class="ans">HTML is the standard language used to create web pages.</p>
+                <a href="https://www.w3schools.com/html/" target="_blank" class="explore-btn">Explore More</a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">1 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://cms.verpex.com/assets/blog/free-html-editors.webp" alt="">
+            <div class="blog-content">
+                <span class="tag">HTML</span>
+                <p class="ques">What are HTML tags?</p>
+                <p class="ans">HTML tags define the structure of web content.</p>
+                <a href="https://www.w3schools.com/html/html_elements.asp" target="_blank" class="explore-btn">Explore
+                    More</a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">2 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://img.freepik.com/free-photo/programming-background-collage_23-2149901778.jpg?semt=ais_hybrid&w=740&q=80"
+                alt="">
+            <div class="blog-content">
+                <span class="tag">HTML</span>
+                <p class="ques">What are HTML attributes?</p>
+                <p class="ans">Attributes provide additional information about HTML elements.</p>
+                <a href="https://www.w3schools.com/html/html_attributes.asp" target="_blank" class="explore-btn">Explore
+                    More</a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">3 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://wallpapers.com/blog/wp-content/uploads/2023/06/Web-development-concept-with-person-using-a-laptop-computer.jpeg"
+                alt="">
+            <div class="blog-content">
+                <span class="tag">HTML</span>
+                <p class="ques">What is semantic HTML?</p>
+                <p class="ans">Semantic HTML improves readability and SEO.</p>
+                <a href="https://www.w3schools.com/html/html5_semantic_elements.asp" target="_blank"
+                    class="explore-btn">Explore More</a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">4 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://fronty.com/static/uploads/1.12-1.01/css%20image/HTML_IMAGE.png" alt="">
+            <div class="blog-content">
+                <span class="tag">HTML</span>
+                <p class="ques">What are HTML forms?</p>
+                <p class="ans">HTML forms are used to collect user input.</p>
+                <a href="https://www.w3schools.com/html/html_forms.asp" target="_blank" class="explore-btn">Explore
+                    More</a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">5 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://img.freepik.com/free-vector/programmers-using-javascript-programming-language-computer-tiny-people-javascript-language-javascript-engine-js-web-development-concept_335657-2412.jpg?semt=ais_hybrid&w=740&q=80"
+                alt="">
+            <div class="blog-content">
+                <span class="tag">JavaScript</span>
+                <p class="ques">What is DOM manipulation?</p>
+                <p class="ans">DOM manipulation changes webpage content dynamically.</p>
+                <a href="https://www.w3schools.com/js/" target="_blank" class="explore-btn">
+                    Explore More
+                </a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">4 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://miro.medium.com/v2/resize:fit:1200/1*kxBdslclglg4zgCw0NMIIA.png" alt="">
+            <div class="blog-content">
+                <span class="tag">React</span>
+                <p class="ques">What are React components?</p>
+                <p class="ans">Components are reusable parts of a UI.</p>
+                <a href="https://www.w3schools.com/react/" target="_blank" class="explore-btn">
+                    Explore More
+                </a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">5 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="blog-card">
+            <img src="https://media.geeksforgeeks.org/wp-content/uploads/20260109124745578888/balanced_scorecard.webp"
+                alt="">
+            <div class="blog-content">
+                <span class="tag">React</span>
+                <p class="ques">What is useState hook?</p>
+                <p class="ans">useState allows you to manage state in functional components.</p>
+                <a href="https://www.w3schools.com/react/react_usestate.asp" target="_blank" class="explore-btn">Explore
+                    More</a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">6 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://engineering.fb.com/wp-content/uploads/2025/10/react-foundation-logo-with-dark-background-1080p.png"
+                alt="">
+            <div class="blog-content">
+                <span class="tag">React</span>
+                <p class="ques">What is useEffect hook?</p>
+                <p class="ans">useEffect handles side effects like API calls and updates.</p>
+                <a href="https://www.w3schools.com/react/react_useeffect.asp" target="_blank"
+                    class="explore-btn">Explore More</a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">7 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://www.tatvasoft.com/blog/wp-content/uploads/2022/07/Why-Use-React.jpg" alt="">
+            <div class="blog-content">
+                <span class="tag">React</span>
+                <p class="ques">What are props in React?</p>
+                <p class="ans">Props are used to pass data between components.</p>
+                <a href="https://www.w3schools.com/react/react_props.asp" target="_blank" class="explore-btn">Explore
+                    More</a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">8 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://assets.lulu.com/cover_thumbs/z/w/zw5dmd-ebook-shortedge-384.jpg" alt="">
+            <div class="blog-content">
+                <span class="tag">React</span>
+                <p class="ques">What is React Router?</p>
+                <p class="ans">React Router enables navigation between different pages.</p>
+                <a href="https://www.w3schools.com/react/react_router.asp" target="_blank" class="explore-btn">Explore
+                    More</a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">9 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://img.freepik.com/free-vector/back-end-typographic-header-software-development-process-website-interface-design-improvement-programming-coding-it-profession-isolated-flat-vector-illustration_613284-210.jpg?semt=ais_hybrid&w=740&q=80"
+                alt="">
+            <div class="blog-content">
+                <span class="tag">Backend</span>
+                <p class="ques">What is an API?</p>
+                <p class="ans">API connects different software systems.</p>
+                <a href="https://www.w3schools.com/backend/" target="_blank" class="explore-btn">
+                    Explore More
+                </a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">6 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="blog-card">
+            <img src="https://miro.medium.com/v2/resize:fit:1400/1*szBsfY6lp8A0jb1zOvJ0mw.jpeg" alt="">
+            <div class="blog-content">
+                <span class="tag">CSS</span>
+                <p class="ques">What is SQL?</p>
+                <p class="ans">SQL manages and queries databases.</p>
+                <a href="https://www.w3schools.com/css/" target="_blank" class="explore-btn">
+                    Explore More
+                </a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">7 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="blog-card">
+            <img src="https://www.21kschool.com/in/wp-content/uploads/sites/4/2023/11/15-Facts-About-Coding-Every-Kid-Should-Know.png"
+                alt="">
+            <div class="blog-content">
+                <span class="tag">HTML</span>
+                <p class="ques">What is clean code?</p>
+                <p class="ans">Clean code is easy to read and maintain.</p>
+                <a href="https://www.w3schools.com/html/" target="_blank" class="explore-btn">
+                    Explore More
+                </a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">8 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="blog-card">
+            <img src="https://img.freepik.com/free-photo/ideas-idea-vision-design-plan-objective-mission-concept_53876-167112.jpg?semt=ais_hybrid&w=740&q=80"
+                alt="">
+            <div class="blog-content">
+                <span class="tag">CSS</span>
+                <p class="ques">What is UI/UX?</p>
+                <p class="ans">UI is interface, UX is user experience.</p>
+                <a href="https://www.w3schools.com/css/" target="_blank" class="explore-btn">
+                    Explore More
+                </a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">9 April 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://www.mckinsey.com/spContent/bespoke/tech-trends-2024-hero-nav/techtrends-hero-desktop.jpg"
+                alt="">
+            <div class="blog-content">
+                <span class="tag">JavaScript</span>
+                <p class="ques">What is Git?</p>
+                <p class="ans">Git tracks changes in code projects.</p>
+                <a href="https://www.w3schools.com/js/" target="_blank" class="explore-btn">
+                    Explore More
+                </a>
+                <div class="blog-content-img">
+                    <img src="logo.png" alt="">
+                    <div>
+                        <p class="name">Sumit Parmar</p>
+                        <p class="date">10 April 2026</p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+        
+<div class="blog-card">
+    <img src="https://images.tynker.com/blog/wp-content/uploads/20230608134157/Untitled-design-1.png" alt="">
+    <div class="blog-content">
+        <span class="tag">CSS</span>
+        <p class="ques">What is CSS Flexbox?</p>
+        <p class="ans">Flexbox is used for flexible and responsive layouts.</p>
+        <a href="https://www.w3schools.com/css/css3_flexbox.asp" target="_blank" class="explore-btn">Explore More</a>
+        <div class="blog-content-img">
+            <img src="logo.png" alt="">
+            <div>
+                <p class="name">Sumit Parmar</p>
+                <p class="date">2 April 2026</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="blog-card">
+    <img src="https://media.licdn.com/dms/image/v2/D5612AQF3SnMyieNeow/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1692960806907?e=2147483647&v=beta&t=nXLF0_y8XOrFoHPHWP26d7HLSVcTHAulrQ6FlJa5xlE" alt="">
+    <div class="blog-content">
+        <span class="tag">CSS</span>
+        <p class="ques">What is CSS Grid?</p>
+        <p class="ans">CSS Grid helps create complex layouts easily.</p>
+        <a href="https://www.w3schools.com/css/css_grid.asp" target="_blank" class="explore-btn">Explore More</a>
+        <div class="blog-content-img">
+            <img src="logo.png" alt="">
+            <div>
+                <p class="name">Sumit Parmar</p>
+                <p class="date">3 April 2026</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="blog-card">
+    <img src="https://blog.pixelfreestudio.com/wp-content/uploads/2024/07/Master-the-Art-of-Styling-Elements-with-CSS-Tips-Tricks-and-Techniques-1200x686-1-1024x585.jpg" alt="">
+    <div class="blog-content">
+        <span class="tag">CSS</span>
+        <p class="ques">What are CSS selectors?</p>
+        <p class="ans">Selectors target HTML elements to apply styles.</p>
+        <a href="https://www.w3schools.com/css/css_selectors.asp" target="_blank" class="explore-btn">Explore More</a>
+        <div class="blog-content-img">
+            <img src="logo.png" alt="">
+            <div>
+                <p class="name">Sumit Parmar</p>
+                <p class="date">4 April 2026</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="blog-card">
+    <img src="https://blog.pixelfreestudio.com/wp-content/uploads/2024/07/build_website_with_chat_gpt_9124ffc119-1024x585.jpg" alt="">
+    <div class="blog-content">
+        <span class="tag">CSS</span>
+        <p class="ques">What are CSS animations?</p>
+        <p class="ans">Animations add motion and transitions to elements.</p>
+        <a href="https://www.w3schools.com/css/css3_animations.asp" target="_blank" class="explore-btn">Explore More</a>
+        <div class="blog-content-img">
+            <img src="logo.png" alt="">
+            <div>
+                <p class="name">Sumit Parmar</p>
+                <p class="date">5 April 2026</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="blog-card">
+    <img src="https://miro.medium.com/1*zG3vs6UzeAMDFunmWlY_Jg.jpeg" alt="">
+    <div class="blog-content">
+        <span class="tag">JavaScript</span>
+        <p class="ques">What is DOM manipulation?</p>
+        <p class="ans">DOM manipulation allows dynamic changes to HTML elements.</p>
+        <a href="https://www.w3schools.com/js/js_htmldom.asp" target="_blank" class="explore-btn">Explore More</a>
+        <div class="blog-content-img">
+            <img src="logo.png" alt="">
+            <div>
+                <p class="name">Sumit Parmar</p>
+                <p class="date">2 April 2026</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="blog-card">
+    <img src="https://cdn.educba.com/academy/wp-content/uploads/2022/01/Javascript-Event-Listener.jpg" alt="">
+    <div class="blog-content">
+        <span class="tag">JavaScript</span>
+        <p class="ques">What are JavaScript events?</p>
+        <p class="ans">Events are actions like click or hover handled by JavaScript.</p>
+        <a href="https://www.w3schools.com/js/js_events.asp" target="_blank" class="explore-btn">Explore More</a>
+        <div class="blog-content-img">
+            <img src="logo.png" alt="">
+            <div>
+                <p class="name">Sumit Parmar</p>
+                <p class="date">3 April 2026</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="blog-card">
+    <img src="https://media.geeksforgeeks.org/wp-content/uploads/20250913153204369940/function1.webp" alt="">
+    <div class="blog-content">
+        <span class="tag">JavaScript</span>
+        <p class="ques">What is a function in JavaScript?</p>
+        <p class="ans">Functions are reusable blocks of code that perform tasks.</p>
+        <a href="https://www.w3schools.com/js/js_functions.asp" target="_blank" class="explore-btn">Explore More</a>
+        <div class="blog-content-img">
+            <img src="logo.png" alt="">
+            <div>
+                <p class="name">Sumit Parmar</p>
+                <p class="date">4 April 2026</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="blog-card">
+    <img src="https://es6.io/images/ES62.png" alt="">
+    <div class="blog-content">
+        <span class="tag">JavaScript</span>
+        <p class="ques">What is ES6?</p>
+        <p class="ans">ES6 introduced modern features like arrow functions and let/const.</p>
+        <a href="https://www.w3schools.com/js/js_es6.asp" target="_blank" class="explore-btn">Explore More</a>
+        <div class="blog-content-img">
+            <img src="logo.png" alt="">
+            <div>
+                <p class="name">Sumit Parmar</p>
+                <p class="date">5 April 2026</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
